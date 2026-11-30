@@ -1,12 +1,10 @@
 {
   "result": "ok",
   "detail": null,
-  "scraped_at": "2026-12-01T08:35:33.902918+11:00",
+  "scraped_at": "2026-12-01T08:36:35.480672+11:00",
   "class_count": 2173,
   "centers_total": 10,
-  "centers_failed": [
-    "Bunker"
-  ],
+  "centers_failed": [],
   "contract_breaks": {},
   "unmapped_locations": []
 }
