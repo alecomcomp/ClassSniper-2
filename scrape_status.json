@@ -1,8 +1,8 @@
 {
   "result": "ok",
   "detail": null,
-  "scraped_at": "2026-12-02T09:59:22.582756+11:00",
-  "class_count": 2040,
+  "scraped_at": "2026-12-03T05:00:58.244288+11:00",
+  "class_count": 1871,
   "centers_total": 10,
   "centers_failed": [],
   "contract_breaks": {},
