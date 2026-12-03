@@ -22,17 +22,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book110310",
-    "date": "2026-12-05",
-    "time": "1:00 PM",
-    "name": "Reformer: Athletic",
-    "class_type": "Reformer Series",
-    "instructor": "Sarah Biordi",
-    "location": "North Sydney",
-    "remaining_spots": 18,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book95858",
     "date": "2026-12-05",
     "time": "1:15 PM",
@@ -99,17 +88,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "107book107664",
-    "date": "2026-12-05",
-    "time": "2:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Danielle Panayi",
-    "location": "North Sydney",
-    "remaining_spots": 0,
-    "capacity": 24
-  },
-  {
     "booking_id": "104book44906",
     "date": "2026-12-05",
     "time": "2:15 PM",
@@ -143,17 +121,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "107book108119",
-    "date": "2026-12-05",
-    "time": "3:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Danielle Panayi",
-    "location": "North Sydney",
-    "remaining_spots": 0,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book95781",
     "date": "2026-12-05",
     "time": "3:30 PM",
@@ -165,28 +132,6 @@
     "capacity": 36
   },
   {
-    "booking_id": "107book108224",
-    "date": "2026-12-05",
-    "time": "4:00 PM",
-    "name": "Reformer: Origins",
-    "class_type": "Reformer Series",
-    "instructor": "Danielle Panayi",
-    "location": "North Sydney",
-    "remaining_spots": 5,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book115325",
-    "date": "2026-12-05",
-    "time": "4:00 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Jessy Patterson",
-    "location": "North Sydney",
-    "remaining_spots": 12,
-    "capacity": 30
-  },
-  {
     "booking_id": "101book96043",
     "date": "2026-12-05",
     "time": "4:30 PM",
@@ -196,17 +141,6 @@
     "location": "Surry Hills",
     "remaining_spots": 24,
     "capacity": 36
-  },
-  {
-    "booking_id": "107book55420",
-    "date": "2026-12-05",
-    "time": "5:00 PM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Jessy Patterson",
-    "location": "North Sydney",
-    "remaining_spots": 14,
-    "capacity": 30
   },
   {
     "booking_id": "106book65482",
@@ -319,17 +253,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book69244",
-    "date": "2026-12-06",
-    "time": "8:30 AM",
-    "name": "Squad",
-    "class_type": "Spin Series",
-    "instructor": "Benjamin Young",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 40
-  },
-  {
     "booking_id": "108book29910",
     "date": "2026-12-06",
     "time": "8:30 AM",
@@ -383,28 +306,6 @@
     "location": "Newtown",
     "remaining_spots": 0,
     "capacity": 23
-  },
-  {
-    "booking_id": "107book55841",
-    "date": "2026-12-06",
-    "time": "9:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jay Haydock",
-    "location": "North Sydney",
-    "remaining_spots": 0,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book55946",
-    "date": "2026-12-06",
-    "time": "9:00 AM",
-    "name": "Breathwork: Dynamic Release (Morning)",
-    "class_type": "Harmony Series",
-    "instructor": "Lauren Wainer",
-    "location": "North Sydney",
-    "remaining_spots": 0,
-    "capacity": 30
   },
   {
     "booking_id": "101book96425",
@@ -506,17 +407,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book119729",
-    "date": "2026-12-06",
-    "time": "9:30 AM",
-    "name": "Surge",
-    "class_type": "Spin Series",
-    "instructor": "Benjamin Young",
-    "location": "North Sydney",
-    "remaining_spots": 29,
-    "capacity": 40
-  },
-  {
     "booking_id": "101book96242",
     "date": "2026-12-06",
     "time": "9:45 AM",
@@ -548,17 +438,6 @@
     "location": "Newtown",
     "remaining_spots": 6,
     "capacity": 23
-  },
-  {
-    "booking_id": "107book56053",
-    "date": "2026-12-06",
-    "time": "10:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jay Haydock",
-    "location": "North Sydney",
-    "remaining_spots": 1,
-    "capacity": 24
   },
   {
     "booking_id": "101book96486",
@@ -803,17 +682,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book108329",
-    "date": "2026-12-06",
-    "time": "1:00 PM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "North Sydney",
-    "remaining_spots": 0,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book99017",
     "date": "2026-12-06",
     "time": "1:00 PM",
@@ -858,17 +726,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book107769",
-    "date": "2026-12-06",
-    "time": "2:00 PM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "North Sydney",
-    "remaining_spots": 1,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book17718",
     "date": "2026-12-06",
     "time": "2:15 PM",
@@ -898,17 +755,6 @@
     "class_type": "Reformer Series",
     "instructor": "Sinead Chabowski",
     "location": "Haymarket",
-    "remaining_spots": 0,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book108674",
-    "date": "2026-12-06",
-    "time": "3:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "North Sydney",
     "remaining_spots": 0,
     "capacity": 24
   },
@@ -1012,17 +858,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "107book101631",
-    "date": "2026-12-07",
-    "time": "5:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Sara Craighead",
-    "location": "North Sydney",
-    "remaining_spots": 19,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book35237",
     "date": "2026-12-07",
     "time": "5:30 AM",
@@ -1118,7 +953,7 @@
     "class_type": "Spin Series",
     "instructor": "Colleen Antony",
     "location": "Marrickville",
-    "remaining_spots": 18,
+    "remaining_spots": 17,
     "capacity": 20
   },
   {
@@ -1166,39 +1001,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book56577",
-    "date": "2026-12-07",
-    "time": "6:00 AM",
-    "name": "Lower Force",
-    "class_type": "S&C Series",
-    "instructor": "Billy Thornhill",
-    "location": "North Sydney",
-    "remaining_spots": 0,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book70052",
-    "date": "2026-12-07",
-    "time": "6:00 AM",
-    "name": "Power Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Kristen Marconi",
-    "location": "North Sydney",
-    "remaining_spots": 21,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book59607",
-    "date": "2026-12-07",
-    "time": "6:00 AM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Kelly Medina",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 30
-  },
-  {
     "booking_id": "108book3149",
     "date": "2026-12-07",
     "time": "6:00 AM",
@@ -1239,7 +1041,7 @@
     "class_type": "Mat Series",
     "instructor": "Eleni Vlahos",
     "location": "Marrickville",
-    "remaining_spots": 17,
+    "remaining_spots": 16,
     "capacity": 20
   },
   {
@@ -1305,7 +1107,7 @@
     "class_type": "Reformer Series",
     "instructor": "Danielle Panayi",
     "location": "Merrylands",
-    "remaining_spots": 22,
+    "remaining_spots": 21,
     "capacity": 22
   },
   {
@@ -1318,17 +1120,6 @@
     "location": "Newtown",
     "remaining_spots": 19,
     "capacity": 23
-  },
-  {
-    "booking_id": "107book101735",
-    "date": "2026-12-07",
-    "time": "6:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Sara Craighead",
-    "location": "North Sydney",
-    "remaining_spots": 18,
-    "capacity": 24
   },
   {
     "booking_id": "101book61217",
@@ -1360,7 +1151,7 @@
     "class_type": "Reformer Series",
     "instructor": "Sienna Lopez",
     "location": "Zetland",
-    "remaining_spots": 23,
+    "remaining_spots": 24,
     "capacity": 24
   },
   {
@@ -1393,17 +1184,6 @@
     "class_type": "S&C Series",
     "instructor": "Jonathan Krisnadi",
     "location": "Merrylands",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book59344",
-    "date": "2026-12-07",
-    "time": "6:50 AM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Kelly Medina",
-    "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
   },
@@ -1505,28 +1285,6 @@
     "location": "Newtown",
     "remaining_spots": 32,
     "capacity": 32
-  },
-  {
-    "booking_id": "107book70104",
-    "date": "2026-12-07",
-    "time": "7:00 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Kristen Marconi",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book56164",
-    "date": "2026-12-07",
-    "time": "7:00 AM",
-    "name": "Lower Force",
-    "class_type": "S&C Series",
-    "instructor": "Billy Thornhill",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "108book9580",
@@ -1661,28 +1419,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book101840",
-    "date": "2026-12-07",
-    "time": "7:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Sara Craighead",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book112303",
-    "date": "2026-12-07",
-    "time": "7:30 AM",
-    "name": "Surge",
-    "class_type": "Spin Series",
-    "instructor": "Eisha Liyanage",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
     "booking_id": "101book61007",
     "date": "2026-12-07",
     "time": "7:30 AM",
@@ -1725,17 +1461,6 @@
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "107book59502",
-    "date": "2026-12-07",
-    "time": "7:40 AM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Kelly Medina",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "105book36165",
@@ -1804,28 +1529,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book70156",
-    "date": "2026-12-07",
-    "time": "8:00 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Kristen Marconi",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book56112",
-    "date": "2026-12-07",
-    "time": "8:00 AM",
-    "name": "Lower Force",
-    "class_type": "S&C Series",
-    "instructor": "Billy Thornhill",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book4038",
     "date": "2026-12-07",
     "time": "8:00 AM",
@@ -1881,17 +1584,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book101945",
-    "date": "2026-12-07",
-    "time": "8:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Sara Craighead",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book59846",
     "date": "2026-12-07",
     "time": "8:30 AM",
@@ -1923,17 +1615,6 @@
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "107book59448",
-    "date": "2026-12-07",
-    "time": "8:40 AM",
-    "name": "Lower Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Kelly Medina",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "105book37328",
@@ -2244,17 +1925,6 @@
     "capacity": 26
   },
   {
-    "booking_id": "107book102050",
-    "date": "2026-12-07",
-    "time": "10:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book41304",
     "date": "2026-12-07",
     "time": "10:30 AM",
@@ -2442,17 +2112,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "107book102155",
-    "date": "2026-12-07",
-    "time": "11:30 AM",
-    "name": "Reformer: Origins",
-    "class_type": "Reformer Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book9841",
     "date": "2026-12-07",
     "time": "11:30 AM",
@@ -2552,28 +2211,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book124790",
-    "date": "2026-12-07",
-    "time": "12:00 PM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Lily Cole",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book56522",
-    "date": "2026-12-07",
-    "time": "12:00 PM",
-    "name": "Lower Force",
-    "class_type": "S&C Series",
-    "instructor": "Patrick Fox",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book86546",
     "date": "2026-12-07",
     "time": "12:00 PM",
@@ -2616,28 +2253,6 @@
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
-  },
-  {
-    "booking_id": "107book90813",
-    "date": "2026-12-07",
-    "time": "12:15 PM",
-    "name": "Beatbox",
-    "class_type": "Spin Series",
-    "instructor": "Montse Miranda",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
-    "booking_id": "107book59711",
-    "date": "2026-12-07",
-    "time": "12:15 PM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Samantha Smolens",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book104469",
@@ -2717,17 +2332,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "107book102260",
-    "date": "2026-12-07",
-    "time": "12:30 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book10387",
     "date": "2026-12-07",
     "time": "12:30 PM",
@@ -2783,28 +2387,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book59394",
-    "date": "2026-12-07",
-    "time": "1:00 PM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Lily Cole",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book59817",
-    "date": "2026-12-07",
-    "time": "1:15 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Samantha Smolens",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "101book100144",
     "date": "2026-12-07",
     "time": "1:15 PM",
@@ -2858,17 +2440,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "107book100950",
-    "date": "2026-12-07",
-    "time": "1:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mackenzie Sengotta",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "106book38221",
@@ -3036,17 +2607,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book102455",
-    "date": "2026-12-07",
-    "time": "4:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book59557",
     "date": "2026-12-07",
     "time": "4:30 PM",
@@ -3168,28 +2728,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book119424",
-    "date": "2026-12-07",
-    "time": "5:00 PM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Kristy Hocking",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book120321",
-    "date": "2026-12-07",
-    "time": "5:00 PM",
-    "name": "Upper Force",
-    "class_type": "S&C Series",
-    "instructor": "Killian Bolster",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book9214",
     "date": "2026-12-07",
     "time": "5:00 PM",
@@ -3232,17 +2770,6 @@
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
-  },
-  {
-    "booking_id": "107book58763",
-    "date": "2026-12-07",
-    "time": "5:15 PM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Elizabeth Topfer",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book104610",
@@ -3353,28 +2880,6 @@
     "location": "Newtown",
     "remaining_spots": 23,
     "capacity": 23
-  },
-  {
-    "booking_id": "107book102365",
-    "date": "2026-12-07",
-    "time": "5:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book57955",
-    "date": "2026-12-07",
-    "time": "5:30 PM",
-    "name": "Beatbox",
-    "class_type": "Spin Series",
-    "instructor": "Frances Lee",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
   },
   {
     "booking_id": "101book59503",
@@ -3531,28 +3036,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book116212",
-    "date": "2026-12-07",
-    "time": "6:00 PM",
-    "name": "Ritual",
-    "class_type": "Mat Series",
-    "instructor": "Kristy Hocking",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book120481",
-    "date": "2026-12-07",
-    "time": "6:00 PM",
-    "name": "Upper Force",
-    "class_type": "S&C Series",
-    "instructor": "Killian Bolster",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book60480",
     "date": "2026-12-07",
     "time": "6:00 PM",
@@ -3617,17 +3100,6 @@
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
-  },
-  {
-    "booking_id": "107book58815",
-    "date": "2026-12-07",
-    "time": "6:15 PM",
-    "name": "Lower Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Elizabeth Topfer",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book59141",
@@ -3727,28 +3199,6 @@
     "location": "Newtown",
     "remaining_spots": 23,
     "capacity": 23
-  },
-  {
-    "booking_id": "107book102670",
-    "date": "2026-12-07",
-    "time": "6:30 PM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book43713",
-    "date": "2026-12-07",
-    "time": "6:30 PM",
-    "name": "Beatbox",
-    "class_type": "Spin Series",
-    "instructor": "Frances Lee",
-    "location": "North Sydney",
-    "remaining_spots": 38,
-    "capacity": 40
   },
   {
     "booking_id": "101book58532",
@@ -3916,17 +3366,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "107book116300",
-    "date": "2026-12-07",
-    "time": "7:10 PM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Kristy Hocking",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "106book64252",
     "date": "2026-12-07",
     "time": "7:15 PM",
@@ -3958,17 +3397,6 @@
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
-  },
-  {
-    "booking_id": "107book58919",
-    "date": "2026-12-07",
-    "time": "7:15 PM",
-    "name": "Upper Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Elizabeth Topfer",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book104561",
@@ -4070,17 +3498,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book102775",
-    "date": "2026-12-07",
-    "time": "7:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book59291",
     "date": "2026-12-07",
     "time": "7:30 PM",
@@ -4134,28 +3551,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "107book71432",
-    "date": "2026-12-08",
-    "time": "5:30 AM",
-    "name": "Squad",
-    "class_type": "Spin Series",
-    "instructor": "Frances Lee",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
-    "booking_id": "107book102560",
-    "date": "2026-12-08",
-    "time": "5:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "North Sydney",
-    "remaining_spots": 26,
-    "capacity": 26
   },
   {
     "booking_id": "108book35753",
@@ -4290,28 +3685,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book73677",
-    "date": "2026-12-08",
-    "time": "6:00 AM",
-    "name": "Infrared Yoga",
-    "class_type": "Yoga Series",
-    "instructor": "Katie Jay",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book72846",
-    "date": "2026-12-08",
-    "time": "6:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Billy Thornhill",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book4753",
     "date": "2026-12-08",
     "time": "6:00 AM",
@@ -4385,17 +3758,6 @@
     "class_type": "S&C Series",
     "instructor": "Paulo Lole",
     "location": "Merrylands",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book49291",
-    "date": "2026-12-08",
-    "time": "6:15 AM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Marcus Parkin",
-    "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
   },
@@ -4486,28 +3848,6 @@
     "location": "Newtown",
     "remaining_spots": 22,
     "capacity": 23
-  },
-  {
-    "booking_id": "107book48448",
-    "date": "2026-12-08",
-    "time": "6:30 AM",
-    "name": "The Zone",
-    "class_type": "Spin Series",
-    "instructor": "Frances Lee",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
-    "booking_id": "107book103065",
-    "date": "2026-12-08",
-    "time": "6:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "101book101312",
@@ -4653,28 +3993,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book50259",
-    "date": "2026-12-08",
-    "time": "7:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Billy Thornhill",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book73525",
-    "date": "2026-12-08",
-    "time": "7:00 AM",
-    "name": "Yoga: Origins",
-    "class_type": "Yoga Series",
-    "instructor": "Katie Jay",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "108book25162",
     "date": "2026-12-08",
     "time": "7:00 AM",
@@ -4739,17 +4057,6 @@
     "location": "Merrylands",
     "remaining_spots": 23,
     "capacity": 23
-  },
-  {
-    "booking_id": "107book50315",
-    "date": "2026-12-08",
-    "time": "7:15 AM",
-    "name": "Upper Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Marcus Parkin",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book64193",
@@ -4838,17 +4145,6 @@
     "location": "Newtown",
     "remaining_spots": 23,
     "capacity": 23
-  },
-  {
-    "booking_id": "107book103170",
-    "date": "2026-12-08",
-    "time": "7:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "101book64475",
@@ -4950,17 +4246,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book49341",
-    "date": "2026-12-08",
-    "time": "8:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Billy Thornhill",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book4979",
     "date": "2026-12-08",
     "time": "8:00 AM",
@@ -4981,28 +4266,6 @@
     "location": "Marrickville",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "107book50152",
-    "date": "2026-12-08",
-    "time": "8:15 AM",
-    "name": "Upper Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Marcus Parkin",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book78224",
-    "date": "2026-12-08",
-    "time": "8:15 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Tan Hutton",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book101471",
@@ -5036,17 +4299,6 @@
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
-  },
-  {
-    "booking_id": "107book103275",
-    "date": "2026-12-08",
-    "time": "8:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "101book63664",
@@ -5188,17 +4440,6 @@
     "class_type": "S&C Series",
     "instructor": "Paulo Lole",
     "location": "Merrylands",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book78048",
-    "date": "2026-12-08",
-    "time": "9:15 AM",
-    "name": "Power Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Tan Hutton",
-    "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
   },
@@ -5390,17 +4631,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book103380",
-    "date": "2026-12-08",
-    "time": "10:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Alison Bruton",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "103book53578",
     "date": "2026-12-08",
     "time": "10:45 AM",
@@ -5544,17 +4774,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "107book103485",
-    "date": "2026-12-08",
-    "time": "11:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Alison Bruton",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book10937",
     "date": "2026-12-08",
     "time": "11:30 AM",
@@ -5687,28 +4906,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book62176",
-    "date": "2026-12-08",
-    "time": "12:00 PM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Simon Corfield",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book49235",
-    "date": "2026-12-08",
-    "time": "12:00 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Billy Thornhill",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book64088",
     "date": "2026-12-08",
     "time": "12:00 PM",
@@ -5751,17 +4948,6 @@
     "location": "Haymarket",
     "remaining_spots": 38,
     "capacity": 38
-  },
-  {
-    "booking_id": "107book62020",
-    "date": "2026-12-08",
-    "time": "12:15 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Jonathon Balzanelli",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book105380",
@@ -5830,17 +5016,6 @@
     "capacity": 28
   },
   {
-    "booking_id": "107book102880",
-    "date": "2026-12-08",
-    "time": "12:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Alison Bruton",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book16231",
     "date": "2026-12-08",
     "time": "12:30 PM",
@@ -5885,17 +5060,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book62232",
-    "date": "2026-12-08",
-    "time": "1:00 PM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Simon Corfield",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "101book62374",
     "date": "2026-12-08",
     "time": "1:00 PM",
@@ -5916,17 +5080,6 @@
     "location": "Haymarket",
     "remaining_spots": 38,
     "capacity": 38
-  },
-  {
-    "booking_id": "107book50102",
-    "date": "2026-12-08",
-    "time": "1:15 PM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Jonathon Balzanelli",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book101696",
@@ -5982,17 +5135,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "107book102985",
-    "date": "2026-12-08",
-    "time": "1:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Alison Bruton",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "106book78904",
@@ -6092,17 +5234,6 @@
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "107book60829",
-    "date": "2026-12-08",
-    "time": "4:00 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Kristy Hocking",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "108book34056",
@@ -6303,28 +5434,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book62282",
-    "date": "2026-12-08",
-    "time": "5:00 PM",
-    "name": "Ritual",
-    "class_type": "Mat Series",
-    "instructor": "Kristy Hocking",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book50205",
-    "date": "2026-12-08",
-    "time": "5:00 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jennia Klimenkova",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book11224",
     "date": "2026-12-08",
     "time": "5:00 PM",
@@ -6378,17 +5487,6 @@
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
-  },
-  {
-    "booking_id": "107book47385",
-    "date": "2026-12-08",
-    "time": "5:15 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Kelly Medina",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book59770",
@@ -6477,28 +5575,6 @@
     "location": "Merrylands",
     "remaining_spots": 30,
     "capacity": 30
-  },
-  {
-    "booking_id": "107book41884",
-    "date": "2026-12-08",
-    "time": "5:30 PM",
-    "name": "Squad",
-    "class_type": "Spin Series",
-    "instructor": "Hayley van Stom",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
-    "booking_id": "107book110500",
-    "date": "2026-12-08",
-    "time": "5:30 PM",
-    "name": "Reformer: Jump Board (Lower Body)",
-    "class_type": "Reformer Series",
-    "instructor": "Sarah Biordi",
-    "location": "North Sydney",
-    "remaining_spots": 23,
-    "capacity": 24
   },
   {
     "booking_id": "101book63290",
@@ -6666,17 +5742,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book50365",
-    "date": "2026-12-08",
-    "time": "6:00 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jennia Klimenkova",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book22493",
     "date": "2026-12-08",
     "time": "6:00 PM",
@@ -6697,17 +5762,6 @@
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "107book94643",
-    "date": "2026-12-08",
-    "time": "6:05 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Kristy Hocking",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "105book79197",
@@ -6741,17 +5795,6 @@
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
-  },
-  {
-    "booking_id": "107book47407",
-    "date": "2026-12-08",
-    "time": "6:15 PM",
-    "name": "Lower Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Kelly Medina",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book106552",
@@ -6807,28 +5850,6 @@
     "location": "Merrylands",
     "remaining_spots": 29,
     "capacity": 30
-  },
-  {
-    "booking_id": "107book41789",
-    "date": "2026-12-08",
-    "time": "6:30 PM",
-    "name": "The Zone",
-    "class_type": "Spin Series",
-    "instructor": "Hayley van Stom",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
-    "booking_id": "107book110638",
-    "date": "2026-12-08",
-    "time": "6:30 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Sarah Biordi",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "101book63502",
@@ -6963,17 +5984,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book49394",
-    "date": "2026-12-08",
-    "time": "7:00 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jennia Klimenkova",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book41776",
     "date": "2026-12-08",
     "time": "7:00 PM",
@@ -7027,17 +6037,6 @@
     "location": "Newtown",
     "remaining_spots": 32,
     "capacity": 32
-  },
-  {
-    "booking_id": "107book47171",
-    "date": "2026-12-08",
-    "time": "7:15 PM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Kelly Medina",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book106844",
@@ -7106,17 +6105,6 @@
     "capacity": 21
   },
   {
-    "booking_id": "107book110731",
-    "date": "2026-12-08",
-    "time": "7:30 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Sarah Biordi",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book63399",
     "date": "2026-12-08",
     "time": "7:30 PM",
@@ -7181,17 +6169,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "107book104105",
-    "date": "2026-12-09",
-    "time": "5:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Lily Cole",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "108book37304",
@@ -7359,39 +6336,6 @@
     "capacity": 28
   },
   {
-    "booking_id": "107book51451",
-    "date": "2026-12-09",
-    "time": "6:00 AM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Taniesha Walker",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book122451",
-    "date": "2026-12-09",
-    "time": "6:00 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Chloe Greenwood",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book49430",
-    "date": "2026-12-09",
-    "time": "6:00 AM",
-    "name": "Upper Force",
-    "class_type": "S&C Series",
-    "instructor": "Inge Schmidt",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book65947",
     "date": "2026-12-09",
     "time": "6:00 AM",
@@ -7535,28 +6479,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book41982",
-    "date": "2026-12-09",
-    "time": "6:30 AM",
-    "name": "Beatbox",
-    "class_type": "Spin Series",
-    "instructor": "Mark Brinker",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
-    "booking_id": "107book109336",
-    "date": "2026-12-09",
-    "time": "6:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Lily Cole",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book66108",
     "date": "2026-12-09",
     "time": "6:30 AM",
@@ -7621,17 +6543,6 @@
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
-  },
-  {
-    "booking_id": "107book51556",
-    "date": "2026-12-09",
-    "time": "6:50 AM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Taniesha Walker",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "105book40839",
@@ -7731,28 +6642,6 @@
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
-  },
-  {
-    "booking_id": "107book123262",
-    "date": "2026-12-09",
-    "time": "7:00 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Chloe Greenwood",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book49475",
-    "date": "2026-12-09",
-    "time": "7:00 AM",
-    "name": "Upper Force",
-    "class_type": "S&C Series",
-    "instructor": "Inge Schmidt",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "108book18440",
@@ -7887,28 +6776,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book42280",
-    "date": "2026-12-09",
-    "time": "7:30 AM",
-    "name": "Beatbox",
-    "class_type": "Spin Series",
-    "instructor": "Mark Brinker",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
-    "booking_id": "107book104315",
-    "date": "2026-12-09",
-    "time": "7:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Lily Cole",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book65844",
     "date": "2026-12-09",
     "time": "7:30 AM",
@@ -7962,17 +6829,6 @@
     "location": "Zetland",
     "remaining_spots": 25,
     "capacity": 25
-  },
-  {
-    "booking_id": "107book51136",
-    "date": "2026-12-09",
-    "time": "7:40 AM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Taniesha Walker",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "105book39924",
@@ -8050,17 +6906,6 @@
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "107book122727",
-    "date": "2026-12-09",
-    "time": "8:00 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Chloe Greenwood",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "108book5783",
@@ -8151,17 +6996,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book109152",
-    "date": "2026-12-09",
-    "time": "8:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Lily Cole",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book66265",
     "date": "2026-12-09",
     "time": "8:30 AM",
@@ -8182,17 +7016,6 @@
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "107book51186",
-    "date": "2026-12-09",
-    "time": "8:40 AM",
-    "name": "Upper Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Marcus Parkin",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "106book42640",
@@ -8525,17 +7348,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book104525",
-    "date": "2026-12-09",
-    "time": "10:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Gianna Petracic",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book102888",
     "date": "2026-12-09",
     "time": "10:30 AM",
@@ -8679,17 +7491,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "107book103690",
-    "date": "2026-12-09",
-    "time": "11:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Gianna Petracic",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book103295",
     "date": "2026-12-09",
     "time": "11:30 AM",
@@ -8811,17 +7612,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book49694",
-    "date": "2026-12-09",
-    "time": "12:00 PM",
-    "name": "Upper Force",
-    "class_type": "S&C Series",
-    "instructor": "Patrick Fox",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book39273",
     "date": "2026-12-09",
     "time": "12:00 PM",
@@ -8864,17 +7654,6 @@
     "location": "Haymarket",
     "remaining_spots": 38,
     "capacity": 38
-  },
-  {
-    "booking_id": "107book49540",
-    "date": "2026-12-09",
-    "time": "12:15 PM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Eisha Liyanage",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book115621",
@@ -8965,17 +7744,6 @@
     "capacity": 32
   },
   {
-    "booking_id": "107book103795",
-    "date": "2026-12-09",
-    "time": "12:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Gianna Petracic",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book18205",
     "date": "2026-12-09",
     "time": "12:30 PM",
@@ -9042,17 +7810,6 @@
     "capacity": 38
   },
   {
-    "booking_id": "107book49802",
-    "date": "2026-12-09",
-    "time": "1:15 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Eisha Liyanage",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "101book105977",
     "date": "2026-12-09",
     "time": "1:15 PM",
@@ -9106,17 +7863,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "107book104900",
-    "date": "2026-12-09",
-    "time": "1:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Gianna Petracic",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "104book69345",
@@ -9240,17 +7986,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book63912",
-    "date": "2026-12-09",
-    "time": "4:00 PM",
-    "name": "Mat Pilates Origins",
-    "class_type": "Mat Series",
-    "instructor": "Amber Libert\u00e9",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "108book34242",
     "date": "2026-12-09",
     "time": "4:00 PM",
@@ -9282,17 +8017,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "107book104630",
-    "date": "2026-12-09",
-    "time": "4:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jessica Caetano",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "105book73447",
@@ -9394,28 +8118,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book63806",
-    "date": "2026-12-09",
-    "time": "5:00 PM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Amber Libert\u00e9",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book49126",
-    "date": "2026-12-09",
-    "time": "5:00 PM",
-    "name": "Lower Force",
-    "class_type": "S&C Series",
-    "instructor": "Killian Bolster",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book66053",
     "date": "2026-12-09",
     "time": "5:00 PM",
@@ -9480,17 +8182,6 @@
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
-  },
-  {
-    "booking_id": "107book49592",
-    "date": "2026-12-09",
-    "time": "5:15 PM",
-    "name": "Lower Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Joey Bowling",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book65691",
@@ -9603,28 +8294,6 @@
     "capacity": 32
   },
   {
-    "booking_id": "107book42378",
-    "date": "2026-12-09",
-    "time": "5:30 PM",
-    "name": "Beatbox",
-    "class_type": "Spin Series",
-    "instructor": "Mark Brinker",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
-    "booking_id": "107book105005",
-    "date": "2026-12-09",
-    "time": "5:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jessica Caetano",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book6193",
     "date": "2026-12-09",
     "time": "5:30 PM",
@@ -9735,28 +8404,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book83467",
-    "date": "2026-12-09",
-    "time": "6:00 PM",
-    "name": "BodyBlast",
-    "class_type": "Mat Series",
-    "instructor": "Amber Libert\u00e9",
-    "location": "North Sydney",
-    "remaining_spots": 27,
-    "capacity": 27
-  },
-  {
-    "booking_id": "107book49179",
-    "date": "2026-12-09",
-    "time": "6:00 PM",
-    "name": "Lower Force",
-    "class_type": "S&C Series",
-    "instructor": "Killian Bolster",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book64632",
     "date": "2026-12-09",
     "time": "6:00 PM",
@@ -9810,17 +8457,6 @@
     "location": "Merrylands",
     "remaining_spots": 31,
     "capacity": 31
-  },
-  {
-    "booking_id": "107book49747",
-    "date": "2026-12-09",
-    "time": "6:15 PM",
-    "name": "Upper Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Joey Bowling",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book67355",
@@ -9942,28 +8578,6 @@
     "location": "Newtown",
     "remaining_spots": 32,
     "capacity": 32
-  },
-  {
-    "booking_id": "107book104735",
-    "date": "2026-12-09",
-    "time": "6:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jessica Caetano",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book42476",
-    "date": "2026-12-09",
-    "time": "6:30 PM",
-    "name": "Beatbox",
-    "class_type": "Spin Series",
-    "instructor": "Mark Brinker",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
   },
   {
     "booking_id": "108book6409",
@@ -10098,17 +8712,6 @@
     "capacity": 35
   },
   {
-    "booking_id": "107book49643",
-    "date": "2026-12-09",
-    "time": "7:15 PM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Joey Bowling",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "101book106490",
     "date": "2026-12-09",
     "time": "7:15 PM",
@@ -10208,17 +8811,6 @@
     "capacity": 21
   },
   {
-    "booking_id": "107book113901",
-    "date": "2026-12-09",
-    "time": "7:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Jessica Caetano",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book12894",
     "date": "2026-12-09",
     "time": "7:30 PM",
@@ -10283,28 +8875,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "107book63436",
-    "date": "2026-12-10",
-    "time": "5:30 AM",
-    "name": "The Zone.",
-    "class_type": "Spin Series",
-    "instructor": "Alexandra Doddridge",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
-    "booking_id": "107book105240",
-    "date": "2026-12-10",
-    "time": "5:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Sara Craighead",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "108book15371",
@@ -10450,28 +9020,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book117106",
-    "date": "2026-12-10",
-    "time": "6:00 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Simon Corfield",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book64734",
-    "date": "2026-12-10",
-    "time": "6:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Honor Mills",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book6803",
     "date": "2026-12-10",
     "time": "6:00 AM",
@@ -10534,17 +9082,6 @@
     "class_type": "S&C Series",
     "instructor": "Paulo Lole",
     "location": "Merrylands",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book65688",
-    "date": "2026-12-10",
-    "time": "6:15 AM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Joey Bowling",
-    "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
   },
@@ -10624,28 +9161,6 @@
     "location": "Newtown",
     "remaining_spots": 23,
     "capacity": 23
-  },
-  {
-    "booking_id": "107book105345",
-    "date": "2026-12-10",
-    "time": "6:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Sara Craighead",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book42574",
-    "date": "2026-12-10",
-    "time": "6:30 AM",
-    "name": "Squad",
-    "class_type": "Spin Series",
-    "instructor": "Alexandra Doddridge",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
   },
   {
     "booking_id": "101book67568",
@@ -10791,28 +9306,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book64893",
-    "date": "2026-12-10",
-    "time": "7:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Honor Mills",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book117268",
-    "date": "2026-12-10",
-    "time": "7:00 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Simon Corfield",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "108book6514",
     "date": "2026-12-10",
     "time": "7:00 AM",
@@ -10877,17 +9370,6 @@
     "location": "Merrylands",
     "remaining_spots": 22,
     "capacity": 22
-  },
-  {
-    "booking_id": "107book65635",
-    "date": "2026-12-10",
-    "time": "7:15 AM",
-    "name": "Lower Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Joey Bowling",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book99140",
@@ -10965,17 +9447,6 @@
     "location": "Newtown",
     "remaining_spots": 23,
     "capacity": 23
-  },
-  {
-    "booking_id": "107book105415",
-    "date": "2026-12-10",
-    "time": "7:30 AM",
-    "name": "Reformer: Jump Board (Lower Body)",
-    "class_type": "Reformer Series",
-    "instructor": "Sara Craighead",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "101book68430",
@@ -11099,17 +9570,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book75281",
-    "date": "2026-12-10",
-    "time": "8:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Honor Mills",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book6908",
     "date": "2026-12-10",
     "time": "8:00 AM",
@@ -11141,17 +9601,6 @@
     "location": "Marrickville",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "107book65845",
-    "date": "2026-12-10",
-    "time": "8:15 AM",
-    "name": "Lower Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Joey Bowling",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book69534",
@@ -11207,17 +9656,6 @@
     "location": "Marrickville",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "107book105650",
-    "date": "2026-12-10",
-    "time": "8:30 AM",
-    "name": "Reformer: Jump Board (Lower Body)",
-    "class_type": "Reformer Series",
-    "instructor": "Sara Craighead",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "101book68587",
@@ -11539,17 +9977,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book105520",
-    "date": "2026-12-10",
-    "time": "10:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Michael Roache",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book69164",
     "date": "2026-12-10",
     "time": "10:30 AM",
@@ -11638,17 +10065,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book64153",
-    "date": "2026-12-10",
-    "time": "11:00 AM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "108book14129",
     "date": "2026-12-10",
     "time": "11:00 AM",
@@ -11713,17 +10129,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "107book105755",
-    "date": "2026-12-10",
-    "time": "11:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Michael Roache",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "108book18949",
@@ -11836,28 +10241,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book64575",
-    "date": "2026-12-10",
-    "time": "12:00 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book64261",
-    "date": "2026-12-10",
-    "time": "12:00 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Luka Cubrilo",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "108book14624",
     "date": "2026-12-10",
     "time": "12:00 PM",
@@ -11955,17 +10338,6 @@
     "location": "Newtown",
     "remaining_spots": 32,
     "capacity": 32
-  },
-  {
-    "booking_id": "107book106060",
-    "date": "2026-12-10",
-    "time": "12:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Michael Roache",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "108book25788",
@@ -12087,17 +10459,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "107book106165",
-    "date": "2026-12-10",
-    "time": "1:30 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Michael Roache",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "106book71529",
@@ -12287,17 +10648,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book105825",
-    "date": "2026-12-10",
-    "time": "4:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book68198",
     "date": "2026-12-10",
     "time": "4:30 PM",
@@ -12408,17 +10758,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book64681",
-    "date": "2026-12-10",
-    "time": "5:00 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book34424",
     "date": "2026-12-10",
     "time": "5:00 PM",
@@ -12461,17 +10800,6 @@
     "location": "Merrylands",
     "remaining_spots": 21,
     "capacity": 21
-  },
-  {
-    "booking_id": "107book65740",
-    "date": "2026-12-10",
-    "time": "5:15 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Kelly Medina",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book114213",
@@ -12582,39 +10910,6 @@
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
-  },
-  {
-    "booking_id": "107book114687",
-    "date": "2026-12-10",
-    "time": "5:30 PM",
-    "name": "Power Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Emmy Drew",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book105930",
-    "date": "2026-12-10",
-    "time": "5:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book43820",
-    "date": "2026-12-10",
-    "time": "5:30 PM",
-    "name": "Beatbox",
-    "class_type": "Spin Series",
-    "instructor": "Lily Jones",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
   },
   {
     "booking_id": "101book70007",
@@ -12782,17 +11077,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book64205",
-    "date": "2026-12-10",
-    "time": "6:00 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book33969",
     "date": "2026-12-10",
     "time": "6:00 PM",
@@ -12824,17 +11108,6 @@
     "location": "Haymarket",
     "remaining_spots": 35,
     "capacity": 35
-  },
-  {
-    "booking_id": "107book65583",
-    "date": "2026-12-10",
-    "time": "6:15 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Kelly Medina",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book69640",
@@ -12945,39 +11218,6 @@
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
-  },
-  {
-    "booking_id": "107book43379",
-    "date": "2026-12-10",
-    "time": "6:30 PM",
-    "name": "Beatbox",
-    "class_type": "Spin Series",
-    "instructor": "Lily Jones",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
-    "booking_id": "107book106435",
-    "date": "2026-12-10",
-    "time": "6:30 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Karen Kwang",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book114572",
-    "date": "2026-12-10",
-    "time": "6:30 PM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Emmy Drew",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book69848",
@@ -13112,17 +11352,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book63541",
-    "date": "2026-12-10",
-    "time": "7:00 PM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jose Da Rocha",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book23408",
     "date": "2026-12-10",
     "time": "7:00 PM",
@@ -13145,17 +11374,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book66058",
-    "date": "2026-12-10",
-    "time": "7:15 PM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Kelly Medina",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "101book106696",
     "date": "2026-12-10",
     "time": "7:15 PM",
@@ -13165,17 +11383,6 @@
     "location": "Surry Hills",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "107book64047",
-    "date": "2026-12-10",
-    "time": "7:20 PM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Aram Faizi",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book99913",
@@ -13255,17 +11462,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book106540",
-    "date": "2026-12-10",
-    "time": "7:30 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book69325",
     "date": "2026-12-10",
     "time": "7:30 PM",
@@ -13319,17 +11515,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "107book106645",
-    "date": "2026-12-11",
-    "time": "5:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "108book17175",
@@ -13453,17 +11638,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book53099",
-    "date": "2026-12-11",
-    "time": "6:00 AM",
-    "name": "Total Force",
-    "class_type": "S&C Series",
-    "instructor": "Billy Thornhill",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book19497",
     "date": "2026-12-11",
     "time": "6:00 AM",
@@ -13517,17 +11691,6 @@
     "location": "Marrickville",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "107book53208",
-    "date": "2026-12-11",
-    "time": "6:15 AM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Marcus Parkin",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book96978",
@@ -13594,17 +11757,6 @@
     "location": "Newtown",
     "remaining_spots": 23,
     "capacity": 23
-  },
-  {
-    "booking_id": "107book106270",
-    "date": "2026-12-11",
-    "time": "6:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "101book97524",
@@ -13772,17 +11924,6 @@
     "capacity": 32
   },
   {
-    "booking_id": "107book52994",
-    "date": "2026-12-11",
-    "time": "7:00 AM",
-    "name": "Total Force",
-    "class_type": "S&C Series",
-    "instructor": "Billy Thornhill",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book19583",
     "date": "2026-12-11",
     "time": "7:00 AM",
@@ -13836,17 +11977,6 @@
     "location": "Marrickville",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "107book53258",
-    "date": "2026-12-11",
-    "time": "7:15 AM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Marcus Parkin",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book70464",
@@ -13935,28 +12065,6 @@
     "location": "Newtown",
     "remaining_spots": 23,
     "capacity": 23
-  },
-  {
-    "booking_id": "107book106750",
-    "date": "2026-12-11",
-    "time": "7:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book109958",
-    "date": "2026-12-11",
-    "time": "7:30 AM",
-    "name": "The Zone",
-    "class_type": "Spin Series",
-    "instructor": "Monique Cheng",
-    "location": "North Sydney",
-    "remaining_spots": 35,
-    "capacity": 35
   },
   {
     "booking_id": "108book1988",
@@ -14080,17 +12188,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book52835",
-    "date": "2026-12-11",
-    "time": "8:00 AM",
-    "name": "Total Force",
-    "class_type": "S&C Series",
-    "instructor": "Billy Thornhill",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book7937",
     "date": "2026-12-11",
     "time": "8:00 AM",
@@ -14124,17 +12221,6 @@
     "capacity": 36
   },
   {
-    "booking_id": "107book53418",
-    "date": "2026-12-11",
-    "time": "8:15 AM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Marcus Parkin",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "101book97075",
     "date": "2026-12-11",
     "time": "8:15 AM",
@@ -14155,17 +12241,6 @@
     "location": "Haymarket",
     "remaining_spots": 38,
     "capacity": 38
-  },
-  {
-    "booking_id": "107book106375",
-    "date": "2026-12-11",
-    "time": "8:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "101book77160",
@@ -14542,17 +12617,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book107080",
-    "date": "2026-12-11",
-    "time": "10:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Gianna Petracic",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "103book59608",
     "date": "2026-12-11",
     "time": "10:45 AM",
@@ -14718,17 +12782,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "107book107185",
-    "date": "2026-12-11",
-    "time": "11:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Gianna Petracic",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book17437",
     "date": "2026-12-11",
     "time": "11:30 AM",
@@ -14817,28 +12870,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book121604",
-    "date": "2026-12-11",
-    "time": "12:00 PM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book52941",
-    "date": "2026-12-11",
-    "time": "12:00 PM",
-    "name": "Total Force",
-    "class_type": "S&C Series",
-    "instructor": "Billy Thornhill",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book109893",
     "date": "2026-12-11",
     "time": "12:00 PM",
@@ -14859,17 +12890,6 @@
     "location": "Zetland",
     "remaining_spots": 25,
     "capacity": 25
-  },
-  {
-    "booking_id": "107book53313",
-    "date": "2026-12-11",
-    "time": "12:15 PM",
-    "name": "Lower Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Samantha Smolens",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book97364",
@@ -14949,17 +12969,6 @@
     "capacity": 28
   },
   {
-    "booking_id": "107book107290",
-    "date": "2026-12-11",
-    "time": "12:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Gianna Petracic",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book17347",
     "date": "2026-12-11",
     "time": "12:30 PM",
@@ -14991,17 +13000,6 @@
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "107book53470",
-    "date": "2026-12-11",
-    "time": "1:15 PM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Samantha Smolens",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book97626",
@@ -15068,17 +13066,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "107book106855",
-    "date": "2026-12-11",
-    "time": "1:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Gianna Petracic",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "108book17523",
@@ -15268,17 +13255,6 @@
     "capacity": 21
   },
   {
-    "booking_id": "107book107395",
-    "date": "2026-12-11",
-    "time": "4:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book17809",
     "date": "2026-12-11",
     "time": "4:30 PM",
@@ -15455,28 +13431,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book115759",
-    "date": "2026-12-11",
-    "time": "5:30 PM",
-    "name": "BodySculpt",
-    "class_type": "Mat Series",
-    "instructor": "Amber Libert\u00e9",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book106960",
-    "date": "2026-12-11",
-    "time": "5:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book20119",
     "date": "2026-12-11",
     "time": "5:30 PM",
@@ -15598,28 +13552,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "107book107500",
-    "date": "2026-12-11",
-    "time": "6:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Karen Kwang",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book86120",
-    "date": "2026-12-11",
-    "time": "6:30 PM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Amber Libert\u00e9",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "108book34777",
     "date": "2026-12-11",
     "time": "6:30 PM",
@@ -15651,17 +13583,6 @@
     "location": "Marrickville",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "107book107805",
-    "date": "2026-12-11",
-    "time": "7:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Karen Kwang",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "108book24026",
@@ -15807,17 +13728,6 @@
     "capacity": 36
   },
   {
-    "booking_id": "107book53680",
-    "date": "2026-12-12",
-    "time": "7:15 AM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Eisha Liyanage",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "105book46525",
     "date": "2026-12-12",
     "time": "7:30 AM",
@@ -15858,17 +13768,6 @@
     "class_type": "Apex Series",
     "instructor": "Flyn Woodward",
     "location": "Zetland",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book113437",
-    "date": "2026-12-12",
-    "time": "7:45 AM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Irene Dang",
-    "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
   },
@@ -16016,17 +13915,6 @@
     "capacity": 28
   },
   {
-    "booking_id": "107book43006",
-    "date": "2026-12-12",
-    "time": "8:00 AM",
-    "name": "Beatbox",
-    "class_type": "Spin Series",
-    "instructor": "Benjamin Young",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
     "booking_id": "101book72994",
     "date": "2026-12-12",
     "time": "8:00 AM",
@@ -16124,28 +14012,6 @@
     "location": "Marrickville",
     "remaining_spots": 36,
     "capacity": 36
-  },
-  {
-    "booking_id": "107book121521",
-    "date": "2026-12-12",
-    "time": "8:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Killian Bolster",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book53836",
-    "date": "2026-12-12",
-    "time": "8:15 AM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Eisha Liyanage",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "105book43324",
@@ -16357,17 +14223,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book113524",
-    "date": "2026-12-12",
-    "time": "9:00 AM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Irene Dang",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "101book76754",
     "date": "2026-12-12",
     "time": "9:00 AM",
@@ -16456,28 +14311,6 @@
     "capacity": 28
   },
   {
-    "booking_id": "107book53784",
-    "date": "2026-12-12",
-    "time": "9:15 AM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Benjamin Young",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book68620",
-    "date": "2026-12-12",
-    "time": "9:15 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Killian Bolster",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book95659",
     "date": "2026-12-12",
     "time": "9:15 AM",
@@ -16520,17 +14353,6 @@
     "location": "Newtown",
     "remaining_spots": 23,
     "capacity": 23
-  },
-  {
-    "booking_id": "107book111514",
-    "date": "2026-12-12",
-    "time": "9:30 AM",
-    "name": "Surge",
-    "class_type": "Spin Series",
-    "instructor": "Eisha Liyanage",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
   },
   {
     "booking_id": "105book75686",
@@ -16665,28 +14487,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book107910",
-    "date": "2026-12-12",
-    "time": "10:00 AM",
-    "name": "Reformer: Origins",
-    "class_type": "Reformer Series",
-    "instructor": "Sarah Biordi",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book113172",
-    "date": "2026-12-12",
-    "time": "10:00 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Amber Libert\u00e9",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "101book73047",
     "date": "2026-12-12",
     "time": "10:00 AM",
@@ -16740,17 +14540,6 @@
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
-  },
-  {
-    "booking_id": "107book53885",
-    "date": "2026-12-12",
-    "time": "10:15 AM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Benjamin Young",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "108book39621",
@@ -16929,28 +14718,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book108015",
-    "date": "2026-12-12",
-    "time": "11:00 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Sarah Biordi",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book116048",
-    "date": "2026-12-12",
-    "time": "11:00 AM",
-    "name": "BodySculpt",
-    "class_type": "Mat Series",
-    "instructor": "Amber Libert\u00e9",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "101book77560",
     "date": "2026-12-12",
     "time": "11:00 AM",
@@ -17083,28 +14850,6 @@
     "capacity": 32
   },
   {
-    "booking_id": "107book115807",
-    "date": "2026-12-12",
-    "time": "12:00 PM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Amber Libert\u00e9",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book110115",
-    "date": "2026-12-12",
-    "time": "12:00 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Sarah Biordi",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book20575",
     "date": "2026-12-12",
     "time": "12:00 PM",
@@ -17193,17 +14938,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book110311",
-    "date": "2026-12-12",
-    "time": "1:00 PM",
-    "name": "Reformer: Athletic",
-    "class_type": "Reformer Series",
-    "instructor": "Sarah Biordi",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book95859",
     "date": "2026-12-12",
     "time": "1:15 PM",
@@ -17270,17 +15004,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "107book107665",
-    "date": "2026-12-12",
-    "time": "2:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "104book44907",
     "date": "2026-12-12",
     "time": "2:15 PM",
@@ -17314,17 +15037,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "107book108120",
-    "date": "2026-12-12",
-    "time": "3:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book95332",
     "date": "2026-12-12",
     "time": "3:30 PM",
@@ -17347,28 +15059,6 @@
     "capacity": 36
   },
   {
-    "booking_id": "107book108225",
-    "date": "2026-12-12",
-    "time": "4:00 PM",
-    "name": "Reformer: Origins",
-    "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book115326",
-    "date": "2026-12-12",
-    "time": "4:00 PM",
-    "name": "Yoga: Flowstate",
-    "class_type": "Yoga Series",
-    "instructor": "Jessy Patterson",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "101book96044",
     "date": "2026-12-12",
     "time": "4:30 PM",
@@ -17389,17 +15079,6 @@
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
-  },
-  {
-    "booking_id": "107book55421",
-    "date": "2026-12-12",
-    "time": "5:00 PM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Jessy Patterson",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "106book65483",
@@ -17512,17 +15191,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book69245",
-    "date": "2026-12-13",
-    "time": "8:30 AM",
-    "name": "Squad",
-    "class_type": "Spin Series",
-    "instructor": "Alexandra Doddridge",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
     "booking_id": "108book29911",
     "date": "2026-12-13",
     "time": "8:30 AM",
@@ -17576,28 +15244,6 @@
     "location": "Newtown",
     "remaining_spots": 23,
     "capacity": 23
-  },
-  {
-    "booking_id": "107book55842",
-    "date": "2026-12-13",
-    "time": "9:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jay Haydock",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book55947",
-    "date": "2026-12-13",
-    "time": "9:00 AM",
-    "name": "Breathwork: Dynamic Release (Morning)",
-    "class_type": "Harmony Series",
-    "instructor": "Lauren Wainer",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book96426",
@@ -17710,17 +15356,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book55631",
-    "date": "2026-12-13",
-    "time": "9:30 AM",
-    "name": "The Zone.",
-    "class_type": "Spin Series",
-    "instructor": "Alexandra Doddridge",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
     "booking_id": "101book96243",
     "date": "2026-12-13",
     "time": "9:45 AM",
@@ -17752,17 +15387,6 @@
     "location": "Newtown",
     "remaining_spots": 23,
     "capacity": 23
-  },
-  {
-    "booking_id": "107book56054",
-    "date": "2026-12-13",
-    "time": "10:00 AM",
-    "name": "Athletica",
-    "class_type": "S&C Series",
-    "instructor": "Jay Haydock",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "101book96487",
@@ -18007,17 +15631,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book108330",
-    "date": "2026-12-13",
-    "time": "1:00 PM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book99018",
     "date": "2026-12-13",
     "time": "1:00 PM",
@@ -18062,17 +15675,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book107770",
-    "date": "2026-12-13",
-    "time": "2:00 PM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book17719",
     "date": "2026-12-13",
     "time": "2:15 PM",
@@ -18102,17 +15704,6 @@
     "class_type": "Reformer Series",
     "instructor": "Jovana Subotic",
     "location": "Haymarket",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book108675",
-    "date": "2026-12-13",
-    "time": "3:00 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Nikki Rubbi-Clarke",
-    "location": "North Sydney",
     "remaining_spots": 24,
     "capacity": 24
   },
@@ -18181,17 +15772,6 @@
     "location": "Marrickville",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "107book123462",
-    "date": "2026-12-14",
-    "time": "5:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Sara Craighead",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "108book35238",
@@ -18337,39 +15917,6 @@
     "capacity": 32
   },
   {
-    "booking_id": "107book59608",
-    "date": "2026-12-14",
-    "time": "6:00 AM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Samantha Smolens",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book56578",
-    "date": "2026-12-14",
-    "time": "6:00 AM",
-    "name": "Lower Force",
-    "class_type": "S&C Series",
-    "instructor": "Billy Thornhill",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book70053",
-    "date": "2026-12-14",
-    "time": "6:00 AM",
-    "name": "Power Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Kristen Marconi",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "108book9127",
     "date": "2026-12-14",
     "time": "6:00 AM",
@@ -18480,17 +16027,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book101736",
-    "date": "2026-12-14",
-    "time": "6:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Sara Craighead",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book61218",
     "date": "2026-12-14",
     "time": "6:30 AM",
@@ -18553,17 +16089,6 @@
     "class_type": "S&C Series",
     "instructor": "Jonathan Krisnadi",
     "location": "Merrylands",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book59345",
-    "date": "2026-12-14",
-    "time": "6:50 AM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Samantha Smolens",
-    "location": "North Sydney",
     "remaining_spots": 30,
     "capacity": 30
   },
@@ -18665,28 +16190,6 @@
     "location": "Newtown",
     "remaining_spots": 20,
     "capacity": 20
-  },
-  {
-    "booking_id": "107book56165",
-    "date": "2026-12-14",
-    "time": "7:00 AM",
-    "name": "Lower Force",
-    "class_type": "S&C Series",
-    "instructor": "Billy Thornhill",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book70105",
-    "date": "2026-12-14",
-    "time": "7:00 AM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Kristen Marconi",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "108book9581",
@@ -18821,28 +16324,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book101841",
-    "date": "2026-12-14",
-    "time": "7:30 AM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Sara Craighead",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book112304",
-    "date": "2026-12-14",
-    "time": "7:30 AM",
-    "name": "Surge",
-    "class_type": "Spin Series",
-    "instructor": "Eisha Liyanage",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
     "booking_id": "101book61008",
     "date": "2026-12-14",
     "time": "7:30 AM",
@@ -18885,17 +16366,6 @@
     "location": "Zetland",
     "remaining_spots": 24,
     "capacity": 24
-  },
-  {
-    "booking_id": "107book59503",
-    "date": "2026-12-14",
-    "time": "7:40 AM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Samantha Smolens",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "105book62852",
@@ -18964,28 +16434,6 @@
     "capacity": 32
   },
   {
-    "booking_id": "107book56113",
-    "date": "2026-12-14",
-    "time": "8:00 AM",
-    "name": "Lower Force",
-    "class_type": "S&C Series",
-    "instructor": "Billy Thornhill",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book70157",
-    "date": "2026-12-14",
-    "time": "8:00 AM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Kristen Marconi",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "108book4039",
     "date": "2026-12-14",
     "time": "8:00 AM",
@@ -19041,17 +16489,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book101946",
-    "date": "2026-12-14",
-    "time": "8:30 AM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Sara Craighead",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "101book100428",
     "date": "2026-12-14",
     "time": "8:30 AM",
@@ -19072,17 +16509,6 @@
     "location": "Surry Hills",
     "remaining_spots": 18,
     "capacity": 18
-  },
-  {
-    "booking_id": "107book59449",
-    "date": "2026-12-14",
-    "time": "8:40 AM",
-    "name": "Lower Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Samantha Smolens",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "103book48747",
@@ -19547,17 +16973,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "107book102156",
-    "date": "2026-12-14",
-    "time": "11:30 AM",
-    "name": "Reformer: Origins",
-    "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book41077",
     "date": "2026-12-14",
     "time": "11:30 AM",
@@ -19657,28 +17072,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book56523",
-    "date": "2026-12-14",
-    "time": "12:00 PM",
-    "name": "Lower Force",
-    "class_type": "S&C Series",
-    "instructor": "Patrick Fox",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
-    "booking_id": "107book124791",
-    "date": "2026-12-14",
-    "time": "12:00 PM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Lily Cole",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "108book27296",
     "date": "2026-12-14",
     "time": "12:00 PM",
@@ -19710,28 +17103,6 @@
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
-  },
-  {
-    "booking_id": "107book90814",
-    "date": "2026-12-14",
-    "time": "12:15 PM",
-    "name": "Beatbox",
-    "class_type": "Spin Series",
-    "instructor": "Jonathon Balzanelli",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
-    "booking_id": "107book59712",
-    "date": "2026-12-14",
-    "time": "12:15 PM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Samantha Smolens",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book104470",
@@ -19811,17 +17182,6 @@
     "capacity": 15
   },
   {
-    "booking_id": "107book102261",
-    "date": "2026-12-14",
-    "time": "12:30 PM",
-    "name": "Reformer: Strong",
-    "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book9929",
     "date": "2026-12-14",
     "time": "12:30 PM",
@@ -19877,28 +17237,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book59395",
-    "date": "2026-12-14",
-    "time": "1:00 PM",
-    "name": "Infrared Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Lily Cole",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book59818",
-    "date": "2026-12-14",
-    "time": "1:15 PM",
-    "name": "Pulse",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Samantha Smolens",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "101book58878",
     "date": "2026-12-14",
     "time": "1:15 PM",
@@ -19952,17 +17290,6 @@
     "location": "Marrickville",
     "remaining_spots": 15,
     "capacity": 15
-  },
-  {
-    "booking_id": "107book102051",
-    "date": "2026-12-14",
-    "time": "1:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Mily Ochoa",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "104book70167",
@@ -20064,17 +17391,6 @@
     "capacity": 23
   },
   {
-    "booking_id": "107book102456",
-    "date": "2026-12-14",
-    "time": "4:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book32850",
     "date": "2026-12-14",
     "time": "4:30 PM",
@@ -20163,28 +17479,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book119425",
-    "date": "2026-12-14",
-    "time": "5:00 PM",
-    "name": "Mat Pilates",
-    "class_type": "Mat Series",
-    "instructor": "Kristy Hocking",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book120322",
-    "date": "2026-12-14",
-    "time": "5:00 PM",
-    "name": "Upper Force",
-    "class_type": "S&C Series",
-    "instructor": "Killian Bolster",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book9215",
     "date": "2026-12-14",
     "time": "5:00 PM",
@@ -20227,17 +17521,6 @@
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
-  },
-  {
-    "booking_id": "107book58764",
-    "date": "2026-12-14",
-    "time": "5:15 PM",
-    "name": "Total Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Elizabeth Topfer",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book58984",
@@ -20337,28 +17620,6 @@
     "location": "Newtown",
     "remaining_spots": 23,
     "capacity": 23
-  },
-  {
-    "booking_id": "107book57956",
-    "date": "2026-12-14",
-    "time": "5:30 PM",
-    "name": "Beatbox",
-    "class_type": "Spin Series",
-    "instructor": "Jonathon Balzanelli",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
-    "booking_id": "107book102366",
-    "date": "2026-12-14",
-    "time": "5:30 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "101book59504",
@@ -20504,28 +17765,6 @@
     "capacity": 20
   },
   {
-    "booking_id": "107book116213",
-    "date": "2026-12-14",
-    "time": "6:00 PM",
-    "name": "Ritual",
-    "class_type": "Mat Series",
-    "instructor": "Kristy Hocking",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
-    "booking_id": "107book120482",
-    "date": "2026-12-14",
-    "time": "6:00 PM",
-    "name": "Upper Force",
-    "class_type": "S&C Series",
-    "instructor": "Killian Bolster",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
-  },
-  {
     "booking_id": "108book9494",
     "date": "2026-12-14",
     "time": "6:00 PM",
@@ -20579,17 +17818,6 @@
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
-  },
-  {
-    "booking_id": "107book58816",
-    "date": "2026-12-14",
-    "time": "6:15 PM",
-    "name": "Lower Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Elizabeth Topfer",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book59142",
@@ -20689,28 +17917,6 @@
     "location": "Newtown",
     "remaining_spots": 23,
     "capacity": 23
-  },
-  {
-    "booking_id": "107book43714",
-    "date": "2026-12-14",
-    "time": "6:30 PM",
-    "name": "Beatbox",
-    "class_type": "Spin Series",
-    "instructor": "Jonathon Balzanelli",
-    "location": "North Sydney",
-    "remaining_spots": 40,
-    "capacity": 40
-  },
-  {
-    "booking_id": "107book102671",
-    "date": "2026-12-14",
-    "time": "6:30 PM",
-    "name": "Reformer: Sculpt",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "North Sydney",
-    "remaining_spots": 24,
-    "capacity": 24
   },
   {
     "booking_id": "101book58533",
@@ -20867,17 +18073,6 @@
     "capacity": 30
   },
   {
-    "booking_id": "107book116301",
-    "date": "2026-12-14",
-    "time": "7:10 PM",
-    "name": "Yoga: Restore",
-    "class_type": "Yoga Series",
-    "instructor": "Kristy Hocking",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
-  },
-  {
     "booking_id": "106book64253",
     "date": "2026-12-14",
     "time": "7:15 PM",
@@ -20909,17 +18104,6 @@
     "location": "Newtown",
     "remaining_spots": 28,
     "capacity": 28
-  },
-  {
-    "booking_id": "107book58920",
-    "date": "2026-12-14",
-    "time": "7:15 PM",
-    "name": "Upper Build",
-    "class_type": "Pulse & Build Series",
-    "instructor": "Elizabeth Topfer",
-    "location": "North Sydney",
-    "remaining_spots": 30,
-    "capacity": 30
   },
   {
     "booking_id": "101book104562",
