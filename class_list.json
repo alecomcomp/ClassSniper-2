@@ -1,16 +1,5 @@
 [
   {
-    "booking_id": "101book103564",
-    "date": "2026-12-09",
-    "time": "3:45 PM",
-    "name": "Reformer: Signature",
-    "class_type": "Reformer Series",
-    "instructor": "Carlos Gallo",
-    "location": "Surry Hills",
-    "remaining_spots": 8,
-    "capacity": 18
-  },
-  {
     "booking_id": "105book40370",
     "date": "2026-12-09",
     "time": "4:00 PM",
