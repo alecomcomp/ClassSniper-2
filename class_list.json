@@ -1547,7 +1547,7 @@
     "class_type": "Yoga Series",
     "instructor": "Anton Anton",
     "location": "Marrickville",
-    "remaining_spots": 30,
+    "remaining_spots": 29,
     "capacity": 36
   },
   {
@@ -2867,7 +2867,7 @@
     "class_type": "Reformer Series",
     "instructor": "Michael Roache",
     "location": "Marrickville",
-    "remaining_spots": 9,
+    "remaining_spots": 10,
     "capacity": 15
   },
   {
@@ -3010,7 +3010,7 @@
     "class_type": "Pulse & Build Series",
     "instructor": "Jonathon Balzanelli",
     "location": "Haymarket",
-    "remaining_spots": 1,
+    "remaining_spots": 0,
     "capacity": 32
   },
   {
