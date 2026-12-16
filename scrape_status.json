@@ -1,17 +1,10 @@
 {
   "result": "ok",
   "detail": null,
-  "scraped_at": "2026-12-17T08:16:19.242547+11:00",
-  "class_count": 563,
+  "scraped_at": "2026-12-17T08:17:33.000310+11:00",
+  "class_count": 949,
   "centers_total": 10,
-  "centers_failed": [
-    "Rockdale",
-    "Newtown",
-    "Bunker",
-    "Surry Hills",
-    "Chatswood",
-    "North Sydney"
-  ],
+  "centers_failed": [],
   "contract_breaks": {},
   "unmapped_locations": []
 }
