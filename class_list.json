@@ -634,7 +634,7 @@
     "class_type": "S&C Series",
     "instructor": "James Wood",
     "location": "Zetland",
-    "remaining_spots": 15,
+    "remaining_spots": 14,
     "capacity": 25
   },
   {
@@ -1162,7 +1162,7 @@
     "class_type": "Yoga Series",
     "instructor": "Irene Dang",
     "location": "North Sydney",
-    "remaining_spots": 0,
+    "remaining_spots": 1,
     "capacity": 30
   },
   {
